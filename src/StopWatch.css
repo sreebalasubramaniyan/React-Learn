@@ -1,0 +1,86 @@
+/* Page background (optional, looks nice) */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+/* Main card */
+.stopWatch {
+  width: min(520px, 92%);
+  margin: 80px auto;
+  padding: 28px 22px;
+  background: #ffffff;
+  border: 1px solid #e6e8eb;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.10);
+  text-align: center;
+}
+
+/* Time display */
+.display {
+  font-size: 52px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 20px 0;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1px solid #eef2f6;
+  margin-bottom: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Buttons row */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* All buttons */
+.controls button {
+  min-width: 120px;
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.08s ease, filter 0.15s ease;
+}
+
+.controls button:active {
+  transform: translateY(1px);
+}
+
+.controls button:hover {
+  filter: brightness(0.95);
+}
+
+/* Individual button colors */
+.start {
+  background: #22c55e;
+}
+
+.stop {
+  background: #ef4444;
+}
+
+.reset {
+  background: #3b82f6;
+}
+
+/* Mobile */
+@media (max-width: 420px) {
+  .display {
+    font-size: 42px;
+  }
+
+  .controls button {
+    width: 100%;
+    min-width: unset;
+  }
+}

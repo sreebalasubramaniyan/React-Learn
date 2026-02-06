@@ -1,0 +1,131 @@
+/* Page base */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+/* Main layout (works even if you don't wrap in a container) */
+h1 {
+  text-align: center;
+  margin: 30px 0 20px;
+  font-size: 34px;
+  letter-spacing: 0.5px;
+}
+
+/* Input area */
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 0 auto 25px;
+  width: min(700px, 92%);
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e6e8eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.input-task {
+  flex: 1;
+  height: 42px;
+  padding: 0 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #cfd6dd;
+  outline: none;
+}
+
+.input-task:focus {
+  border-color: #7aa7ff;
+  box-shadow: 0 0 0 4px rgba(122, 167, 255, 0.25);
+}
+
+/* Add button (the first button in input-container) */
+.input-container button {
+  height: 42px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #2e7dff;
+  color: white;
+}
+
+.input-container button:hover {
+  filter: brightness(0.95);
+}
+
+/* List */
+ol {
+  width: min(700px, 92%);
+  margin: 0 auto 40px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Each task row */
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 14px;
+  background: #ffffff;
+  border: 1px solid #e6e8eb;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+/* Task text */
+.task {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+/* Delete button (inside li) */
+li button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #ff3b3b;
+  color: white;
+}
+
+li button:hover {
+  filter: brightness(0.95);
+}
+
+/* Mobile friendly */
+@media (max-width: 480px) {
+  .input-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .input-container button {
+    width: 100%;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  li button {
+    width: 100%;
+  }
+}
